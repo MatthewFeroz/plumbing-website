@@ -5,15 +5,19 @@ const list = document.getElementById("town-list");
 const towns = Array.from(list.children);
 
 function normalizeTown(value) {
-  return value.toLowerCase().replace(/[\s-]+/g, "");
+  return value.toLowerCase().trim()
+    .replace(/[\s,]+(?:n\.?\s*j\.?|new jersey)$/, "")
+    .replace(/^township of washington$/, "washington township")
+    .replace(/\btwp\.?$/, "township")
+    .replace(/[\s,‐‑–-]+/g, "");
 }
 
 function filterTowns() {
   const query = normalizeTown(search.value);
-  const matches = towns.filter(town => {
-    town.hidden = !normalizeTown(town.textContent).includes(query);
-    return !town.hidden;
-  });
+  const exact = towns.find(town => normalizeTown(town.textContent) === query);
+  const matches = exact ? [exact] : towns.filter(town => normalizeTown(town.textContent).includes(query));
+
+  for (const town of towns) town.hidden = !matches.includes(town);
   list.hidden = matches.length === 0;
 
   if (!query) {
@@ -21,7 +25,7 @@ function filterTowns() {
   } else if (!matches.length) {
     statusMessage.textContent = "No match in this list. We serve all of Bergen County.";
   } else if (matches.length === 1) {
-    statusMessage.textContent = "One match in this list: " + matches[0].textContent + ".";
+    statusMessage.textContent = "We serve " + matches[0].textContent + ", NJ.";
   } else {
     statusMessage.textContent = matches.length + " matching towns.";
   }

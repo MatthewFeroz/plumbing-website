@@ -6,6 +6,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://rmplumbingheatingnj.com/services/</loc>
+    <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://rmplumbingheatingnj.com/about.html</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>

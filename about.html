@@ -23,9 +23,9 @@
     <link rel="icon" type="image/png" sizes="512x512" href="/favicon/android-chrome-512x512.png">
     <link rel="manifest" href="/favicon/site.webmanifest">
 
-    <link rel="stylesheet" href="style.css?v=9a66e71">
+    <link rel="stylesheet" href="style.css?v=09a4528d75">
     <script src="navigation.js" defer></script>
-    <script src="towns.js" defer></script>
+    <script src="towns.js?v=96b8d1ec27" defer></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -41,16 +41,22 @@
       },
       "areaServed": [
         "Bergen County, NJ",
+        "Allendale",
         "Alpine",
         "Bergenfield",
+        "Bogota",
+        "Carlstadt",
         "Cliffside Park",
         "Closter",
         "Cresskill",
         "Demarest",
         "Dumont",
+        "East Rutherford",
         "Edgewater",
         "Elmwood Park",
+        "Emerson",
         "Englewood",
+        "Englewood Cliffs",
         "Fair Lawn",
         "Fairview",
         "Fort Lee",
@@ -58,29 +64,52 @@
         "Garfield",
         "Glen Rock",
         "Hackensack",
+        "Harrington Park",
+        "Hasbrouck Heights",
+        "Haworth",
+        "Hillsdale",
         "Ho-Ho-Kus",
         "Leonia",
+        "Little Ferry",
         "Lodi",
         "Lyndhurst",
         "Mahwah",
         "Maywood",
         "Midland Park",
+        "Montvale",
+        "Moonachie",
         "New Milford",
         "North Arlington",
         "Northvale",
         "Norwood",
         "Oakland",
+        "Old Tappan",
+        "Oradell",
         "Palisades Park",
         "Paramus",
+        "Park Ridge",
         "Ramsey",
+        "Ridgefield",
+        "Ridgefield Park",
         "Ridgewood",
         "River Edge",
+        "River Vale",
         "Rochelle Park",
+        "Rockleigh",
         "Rutherford",
+        "Saddle Brook",
         "Saddle River",
+        "South Hackensack",
         "Teaneck",
         "Tenafly",
+        "Teterboro",
+        "Upper Saddle River",
         "Waldwick",
+        "Wallington",
+        "Washington Township",
+        "Westwood",
+        "Wood-Ridge",
+        "Woodcliff Lake",
         "Wyckoff"
       ],
       "openingHoursSpecification": {
@@ -129,7 +158,8 @@
             <details>
               <summary>Services</summary>
               <div>
-                <a href="emergency-plumbing.html">Emergency plumbing</a>
+                <a href="/services/">All services</a>
+                <a href="emergency-plumbing.html">Plumbing repairs &amp; emergencies</a>
                 <a href="emergency-heating-repair.html">Emergency heating repair</a>
                 <a href="water-heater-services.html">Water heater services</a>
                 <a href="drain-cleaning.html">Drain cleaning</a>
@@ -152,7 +182,7 @@
           <p>We handle everyday repairs, new water heater installations and emergencies. Call any time for a burst pipe, a loss of heat or another urgent problem.</p>
           <a class="more" href="/#services">Explore our services <svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"></use></svg></a>
         </div>
-        <div class="panel">
+        <div class="panel" id="licenses">
           <h2>Licensed &amp; insured</h2>
           <dl>
             <dt>New Jersey Master Plumber License</dt>
@@ -173,26 +203,32 @@
       <section class="wrap section" id="areas">
         <p class="eyebrow">Service area</p>
         <h2>Bergen County &amp; surrounding communities</h2>
-        <p>We serve all of Bergen County, New Jersey, including these towns.</p>
+        <p>We serve all 70 municipalities in Bergen County, New Jersey.</p>
         <div class="town-filter" hidden>
           <label for="town-search">Find your town</label>
           <div>
-            <input id="town-search" type="search" aria-controls="town-list" autocomplete="off" spellcheck="false">
+            <input id="town-search" type="search" placeholder="e.g. Westwood, NJ" aria-controls="town-list" autocomplete="off" spellcheck="false">
             <button type="button">Clear</button>
           </div>
           <p role="status" aria-live="polite" aria-atomic="true"></p>
         </div>
         <ul class="towns" id="town-list">
+          <li>Allendale</li>
           <li>Alpine</li>
           <li>Bergenfield</li>
+          <li>Bogota</li>
+          <li>Carlstadt</li>
           <li>Cliffside Park</li>
           <li>Closter</li>
           <li>Cresskill</li>
           <li>Demarest</li>
           <li>Dumont</li>
+          <li>East Rutherford</li>
           <li>Edgewater</li>
           <li>Elmwood Park</li>
+          <li>Emerson</li>
           <li>Englewood</li>
+          <li>Englewood Cliffs</li>
           <li>Fair Lawn</li>
           <li>Fairview</li>
           <li>Fort Lee</li>
@@ -200,29 +236,52 @@
           <li>Garfield</li>
           <li>Glen Rock</li>
           <li>Hackensack</li>
+          <li>Harrington Park</li>
+          <li>Hasbrouck Heights</li>
+          <li>Haworth</li>
+          <li>Hillsdale</li>
           <li>Ho-Ho-Kus</li>
           <li>Leonia</li>
+          <li>Little Ferry</li>
           <li>Lodi</li>
           <li>Lyndhurst</li>
           <li>Mahwah</li>
           <li>Maywood</li>
           <li>Midland Park</li>
+          <li>Montvale</li>
+          <li>Moonachie</li>
           <li>New Milford</li>
           <li>North Arlington</li>
           <li>Northvale</li>
           <li>Norwood</li>
           <li>Oakland</li>
+          <li>Old Tappan</li>
+          <li>Oradell</li>
           <li>Palisades Park</li>
           <li>Paramus</li>
+          <li>Park Ridge</li>
           <li>Ramsey</li>
+          <li>Ridgefield</li>
+          <li>Ridgefield Park</li>
           <li>Ridgewood</li>
           <li>River Edge</li>
+          <li>River Vale</li>
           <li>Rochelle Park</li>
+          <li>Rockleigh</li>
           <li>Rutherford</li>
+          <li>Saddle Brook</li>
           <li>Saddle River</li>
+          <li>South Hackensack</li>
           <li>Teaneck</li>
           <li>Tenafly</li>
+          <li>Teterboro</li>
+          <li>Upper Saddle River</li>
           <li>Waldwick</li>
+          <li>Wallington</li>
+          <li>Washington Township</li>
+          <li>Westwood</li>
+          <li>Wood-Ridge</li>
+          <li>Woodcliff Lake</li>
           <li>Wyckoff</li>
         </ul>
         <p><a href="tel:+12015222058">Call us</a> or <a href="sms:+12015222058">text us</a> to check service at your address.</p>
@@ -250,7 +309,8 @@
           </div>
           <nav aria-label="Services">
             <h2>Services</h2>
-            <a href="emergency-plumbing.html">Emergency plumbing</a>
+            <a href="/services/">All services</a>
+            <a href="emergency-plumbing.html">Plumbing repairs &amp; emergencies</a>
             <a href="emergency-heating-repair.html">Emergency heating repair</a>
             <a href="water-heater-services.html">Water heater services</a>
             <a href="drain-cleaning.html">Drain cleaning</a>
@@ -259,6 +319,7 @@
             <h2>Company</h2>
             <a href="/">Home</a>
             <a href="about.html">About us</a>
+            <a href="/services/#questions">Common questions</a>
             <a href="/#areas">Service area</a>
             <a href="contact.html">Contact us</a>
           </nav>
