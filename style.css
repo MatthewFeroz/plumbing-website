@@ -61,6 +61,7 @@ p + p, h2 + p { margin-top: 1rem; }
 .more, .back { font-weight: 700; text-decoration: none; padding-block: .625rem; }
 .more { margin-top: 1.25rem; }
 .more:hover, .back:hover { text-decoration: underline; }
+.more-note { margin-top: 2rem; }
 
 .skip { position: absolute; top: .5rem; left: .5rem; background: white; z-index: 5; padding: .75rem; }
 .skip:not(:focus) { transform: translateY(-150%); }
